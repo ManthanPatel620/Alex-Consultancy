@@ -176,6 +176,24 @@ export default function Footer() {
                 </a>
               ))}
 
+              <a
+                href="mailto:alexconsultancy1401@gmail.com"
+                style={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '0.6rem',
+                  color: '#a0a0b0',
+                  fontSize: '0.88rem',
+                  textDecoration: 'none',
+                  transition: 'color 0.3s',
+                }}
+                onMouseEnter={(e) => e.currentTarget.style.color = '#d4a843'}
+                onMouseLeave={(e) => e.currentTarget.style.color = '#a0a0b0'}
+              >
+                <Mail size={15} color="#d4a843" />
+                <span>alexconsultancy1401@gmail.com</span>
+              </a>
+
               <div style={{
                 display: 'flex',
                 alignItems: 'flex-start',
