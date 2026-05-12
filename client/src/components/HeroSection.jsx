@@ -76,7 +76,7 @@ export default function HeroSection() {
             animationDelay: '0.1s',
           }}
         >
-          ✨ 20% Discount on First Filing
+          ✨ 20% Discount on First GST Filing
         </div>
 
         {/* Heading */}
