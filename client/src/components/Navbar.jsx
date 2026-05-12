@@ -144,7 +144,7 @@ export default function Navbar() {
             ))}
           </div>
           <a
-            href="tel:9313255794"
+            href="tel:7016793821"
             className="btn btn-primary nav-cta"
             style={{ display: 'none', fontSize: '0.85rem', padding: '0.65rem 1.5rem' }}
           >
@@ -213,7 +213,7 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href="tel:9313255794"
+            href="tel:7016793821"
             className="btn btn-primary"
             style={{ marginTop: '0.75rem', fontSize: '0.9rem' }}
           >

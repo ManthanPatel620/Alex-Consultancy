@@ -76,7 +76,7 @@ export default function HeroSection() {
             animationDelay: '0.1s',
           }}
         >
-          ✨ 20% Discount on Return Filing
+          ✨ 20% Discount on First Filing
         </div>
 
         {/* Heading */}
@@ -137,12 +137,12 @@ export default function HeroSection() {
             <ArrowRight size={18} />
           </button>
           <a
-            href="tel:9313255794"
+            href="tel:7016793821"
             className="btn btn-outline"
             id="hero-cta-call"
           >
             <PhoneCall size={18} />
-            Call: 93132 55794
+            Call: 70167 93821
           </a>
         </div>
 

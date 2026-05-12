@@ -1,19 +1,33 @@
 import * as LucideIcons from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 
-export default function ServiceCard({ service, index }) {
+export default function ServiceCard({ service, index, onClick }) {
   const IconComponent = LucideIcons[service.icon] || LucideIcons.FileText;
+
+  const handleKeyDown = (e) => {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      onClick?.();
+    }
+  };
 
   return (
     <div
       id={`service-card-${index}`}
-      className="glass"
+      className="glass service-card"
+      role="button"
+      tabIndex={0}
+      onClick={onClick}
+      onKeyDown={handleKeyDown}
       style={{
         padding: '2rem',
         borderRadius: '16px',
         transition: 'all 0.4s cubic-bezier(0.4, 0, 0.2, 1)',
-        cursor: 'default',
+        cursor: 'pointer',
         position: 'relative',
         overflow: 'hidden',
+        display: 'flex',
+        flexDirection: 'column',
       }}
       onMouseEnter={(e) => {
         e.currentTarget.style.transform = 'translateY(-8px)';
@@ -82,6 +96,8 @@ export default function ServiceCard({ service, index }) {
           display: 'flex',
           flexDirection: 'column',
           gap: '0.5rem',
+          marginBottom: '1.5rem',
+          flex: 1,
         }}>
           {service.features.map((feature, i) => (
             <li key={i} style={{
@@ -103,6 +119,22 @@ export default function ServiceCard({ service, index }) {
           ))}
         </ul>
       )}
+
+      {/* View Pricing CTA */}
+      <div className="service-card-cta" style={{
+        display: 'flex',
+        alignItems: 'center',
+        gap: '0.4rem',
+        fontSize: '0.88rem',
+        fontWeight: 600,
+        color: '#d4a843',
+        marginTop: 'auto',
+        paddingTop: '0.5rem',
+        transition: 'gap 0.3s ease',
+      }}>
+        View Pricing
+        <ArrowRight size={15} style={{ transition: 'transform 0.3s ease' }} />
+      </div>
     </div>
   );
 }
